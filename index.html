@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício 6 - Formulário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="criarFormularioLogin()">
+</body>
+
+<script>
+  function criarFormularioLogin() {
+    const formWrapper = document.createElement('div');
+    formWrapper.className = 'form-wrapper';
+
+    const form = document.createElement('form');
+    form.className = 'formulario';
+    form.method = 'POST';
+   
+
+    const titulo = document.createElement('h2');
+    titulo.innerText = 'Formulário';
+
+    const inputUsuario = document.createElement('input');
+    inputUsuario.type = 'text';
+    inputUsuario.name = 'usuario';
+    inputUsuario.placeholder = 'Usuário';
+    inputUsuario.required = true;
+
+    const inputSenha = document.createElement('input');
+    inputSenha.type = 'password';
+    inputSenha.name = 'senha';
+    inputSenha.placeholder = 'Senha';
+    inputSenha.required = true;
+
+    const botao = document.createElement('button');
+    botao.type = 'submit';
+    botao.innerText = 'Entrar';
+
+    form.appendChild(titulo);
+    form.appendChild(inputUsuario);
+    form.appendChild(inputSenha);
+    form.appendChild(botao);
+
+    formWrapper.appendChild(form);
+    document.body.appendChild(formWrapper);
+  }
+</script>
+</html>
